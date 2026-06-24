@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Share and Cook</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+ 
+<body>
+  <header>
+    <nav class="menu" aria-label="Menu principal">
+      <img src="imagens/logo.png" alt="Share and Cook" class="logo-img" />
+      <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#receitas">Receitas</a></li>
+        <li><a href="#enviar">Enviar Receita</a></li>
+      </ul>
+    </nav>
+  </header>
+ 
+  <main>
+    <section id="inicio" class="destaque">
+      <h2>Compartilhe suas receitas favoritas!</h2>
+      <p>Aqui você encontra receitas feitas com amor.</p>
+    </section>
+ 
+    <section id="receitas" class="receitas">
+      <h2 class="section-title">Últimas receitas</h2>
+ 
+      <div class="cards-grid">
+ 
+        <!-- Card: Bolo de Chocolate -->
+        <div class="card">
+          <img src="imagens/chocolate.jpeg" alt="Bolo de Chocolate" class="chocolate-img" />
+          <div class="card-body">
+            <h3>Bolo de Chocolate</h3>
+            <p class="autor">Enviado por: Ana</p>
+            <a href="#" class="btn-outline" onclick="abrirReceita(event, 'receita-chocolate')">Ver receita</a>
+          </div>
+        </div>
+ 
+        <!-- Card: Torta de Limão -->
+        <div class="card">
+          <img src="imagens/torta.jpeg" alt="Torta de Limão" class="torta-img" />
+          <div class="card-body">
+            <h3>Torta de Limão</h3>
+            <p class="autor">Enviado por: Maria</p>
+            <a href="#" class="btn-outline" onclick="abrirReceita(event, 'receita-limao')">Ver receita</a>
+          </div>
+        </div>
+ 
+        <!-- Card: Bolo de Cenoura -->
+        <div class="card">
+          <img src="imagens/cenoura.jpeg" alt="Bolo de Cenoura" class="cenoura-img" />
+          <div class="card-body">
+            <h3>Bolo de Cenoura</h3>
+            <p class="autor">Enviado por: João</p>
+            <a href="#" class="btn-outline" onclick="abrirReceita(event, 'receita-cenoura')">Ver receita</a>
+          </div>
+        </div>
+ 
+        <!-- Card: Cookies -->
+        <div class="card">
+          <img src="imagens/cookies.jpeg" alt="Cookies" class="cookies" />
+          <div class="card-body">
+            <h3>Cookies</h3>
+            <p class="autor">Enviado por: Camila</p>
+            <a href="#" class="btn-outline" onclick="abrirReceita(event, 'receita-cookie')">Ver receita</a>
+          </div>
+        </div>
+ 
+      </div>
+    </section>
+ 
+    <!-- Janelas de receita (modais) fora do grid -->
+ 
+    <div id="receita-chocolate" class="janela-receita" style="display:none;">
+      <div class="conteudo-receita">
+        <h2>Bolo de Chocolate</h2>
+        <h3>Ingredientes</h3>
+        <ul>
+          <li>3 ovos</li>
+          <li>2 xícaras de farinha</li>
+          <li>1 xícara de chocolate</li>
+          <li>1 e 1/2 xícara de açúcar</li>
+          <li>1/2 xícara de óleo</li>
+          <li>1 pitada de sal</li>
+          <li>1 xícara de água quente</li>
+          <li>1 colher de sopa de fermento em pó</li>
+        </ul>
+        <h3>Cobertura</h3>
+        <ul>
+          <li>4 colheres de sopa de leite</li>
+          <li>1 colher de sopa de manteiga</li>
+          <li>1/2 xícara de chocolate em pó</li>
+          <li>1 xícara de açúcar</li>
+        </ul>
+        <h3>Modo de preparo</h3>
+        <p>1- Em um liquidificador, bata os ovos, o açúcar, o óleo, o achocolatado e a farinha de trigo. Importante: caso seu liquidificador não seja muito potente, coloque a farinha aos poucos conforme bate e, quando a massa ficar mais densa, passe para uma tigela e misture o restante da farinha com um fouet.
+        <br>2- Despeje a massa em uma tigela e adicione a água quente, o sal e o fermento, misturando bem.
+        <br>3- Despeje a massa em uma forma untada e asse em forno médio-alto (200°C), preaquecido, por 40 minutos.
+        <br>4- Desenforme ainda quente.</p>
+        <h4>Cobertura</h4>
+        <p>Em uma panela, leve todos os ingredientes ao fogo até levantar fervura. Despeje ainda quente em cima do bolo.</p>
+        <button onclick="fecharReceita('receita-chocolate')">Fechar</button>
+      </div>
+    </div>
+ 
+    <div id="receita-limao" class="janela-receita" style="display:none;">
+      <div class="conteudo-receita">
+        <h2>Torta de Limão</h2>
+        <h3>Ingredientes</h3>
+        <ul>
+          <li>200g biscoito de maisena</li>
+          <li>150g de margarina</li>
+          <li>1 lata de leite condensado</li>
+          <li>1 caixa de creme de leite</li>
+          <li>Suco de 4 limões</li>
+          <li>Raspa de 2 limões</li>
+        </ul>
+        <h3>Cobertura</h3>
+        <ul>
+          <li>3 ou 4 claras de ovo</li>
+          <li>3 colheres (sopa) de açúcar</li>
+          <li>Raspas de 2 limões para decorar</li>
+        </ul>
+        <h3>Modo de preparo</h3>
+        <p>1- Triture o biscoito de maisena em um liquidificador ou processador.
+        <br>2- Junte a margarina e bata mais um pouco.
+        <br>3- Despeje a massa em uma forma de fundo removível (27 cm de diâmetro).
+        <br>4- Com as mãos, espalhe os biscoitos triturados no fundo e nas laterais da forma, cobrindo toda área de maneira uniforme.
+        <br>5- Leve ao forno médio (180°C), preaquecido, por aproximadamente 10 minutos.</p>
+        <h4>Recheio</h4>
+        <p>Bata todos os ingredientes no liquidificador (exceto as raspas de limão) até obter um creme liso e firme. Recheie a massa já assada e leve à geladeira por 30 minutos.</p>
+        <h4>Cobertura</h4>
+        <p>Bata as claras em neve e acrescente o açúcar. Misture até obter um ponto de suspiro e leve ao forno até dourar. Desenforme a torta (sem retirar o fundo falso), despeje a cobertura e acrescente as raspas de limão.</p>
+        <button onclick="fecharReceita('receita-limao')">Fechar</button>
+      </div>
+    </div>
+ 
+    <div id="receita-cenoura" class="janela-receita" style="display:none;">
+      <div class="conteudo-receita">
+        <h2>Bolo de Cenoura</h2>
+        <h3>Ingredientes</h3>
+        <ul>
+          <li>1/2 xícara (chá) de óleo</li>
+          <li>4 ovos</li>
+          <li>2 e 1/2 xícaras (chá) de farinha de trigo</li>
+          <li>3 cenouras médias raladas</li>
+          <li>2 xícaras (chá) de açúcar</li>
+          <li>1 colher (sopa) de fermento em pó</li>
+        </ul>
+        <h3>Cobertura</h3>
+        <ul>
+          <li>1 colher (sopa) de manteiga</li>
+          <li>1 xícara (chá) de açúcar</li>
+          <li>3 colheres (sopa) de chocolate em pó</li>
+          <li>1 xícara (chá) de leite</li>
+        </ul>
+        <h3>Modo de preparo</h3>
+        <p>1- Em um liquidificador, adicione a cenoura, os ovos e o óleo, depois misture.
+        <br>2- Acrescente o açúcar e bata novamente por 5 minutos.
+        <br>3- Em uma tigela ou na batedeira, adicione a farinha de trigo e depois misture novamente.
+        <br>4- Acrescente o fermento e misture lentamente com uma colher.
+        <br>5- Asse em um forno preaquecido a 180°C por aproximadamente 40 minutos.</p>
+        <h4>Cobertura</h4>
+        <p>Despeje em uma tigela a manteiga, o chocolate em pó, o açúcar e o leite, depois misture. Leve a mistura ao fogo e continue misturando até obter uma consistência cremosa, depois despeje a calda por cima do bolo.</p>
+        <button onclick="fecharReceita('receita-cenoura')">Fechar</button>
+      </div>
+    </div>
+ 
+    <div id="receita-cookie" class="janela-receita" style="display:none;">
+      <div class="conteudo-receita">
+        <h2>Cookies</h2>
+        <h3>Ingredientes</h3>
+        <ul>
+          <li>150g de margarina</li>
+          <li>1 xícara (chá) de açúcar mascavo</li>
+          <li>1 3/4 de xícara (chá) de farinha de trigo</li>
+          <li>300g de chocolate em gotas ou picado</li>
+          <li>3/4 xícara (chá) de açúcar</li>
+          <li>1 ovo</li>
+          <li>1 colher (sopa) de fermento em pó</li>
+        </ul>
+        <h3>Modo de preparo</h3>
+        <p>1- Em um recipiente misture a margarina, açúcar e açúcar mascavo; bata até ficar uma mistura homogênea.
+        <br>2- Adicione o ovo batido aos poucos e misture.
+        <br>3- Ainda mexendo, acrescente a farinha aos poucos e a canela e/ou baunilha.
+        <br>4- Por último, o fermento em pó.
+        <br>5- Faça bolinhas pequenas.
+        <br>6- Coloque em uma forma untada e achate as bolinhas deixando espaço entre elas.
+        <br>7- Acrescente o chocolate picado ou em gotas em cima das bolinhas achatadas.
+        <br>8- Asse em forno preaquecido a 200°C por aproximadamente 20 minutos, ou até as bordas dos cookies ficarem levemente escuras.
+        <br>9- Deixar esfriar para desenformar (quando quentes os biscoitos ainda estarão moles).</p>
+        <button onclick="fecharReceita('receita-cookie')">Fechar</button>
+      </div>
+    </div>
+ 
+    <div id="enviar" class="cta-banner">
+      <div class="cta-text">
+        <h3>Tem uma receita para compartilhar?</h3>
+        <p>Envie para nós e faça parte da nossa coleção!</p>
+      </div>
+      <a href="#form-receita" class="btn-primary">Enviar receita</a>
+    </div>
+ 
+    <form id="form-receita" class="form-receita" action="#" method="post">
+      <h2>Enviar Receita</h2>
+ 
+      <label for="nome">Nome da Receita</label>
+      <input type="text" id="nome" name="nome" required>
+ 
+      <label for="autor">Seu Nome</label>
+      <input type="text" id="autor" name="autor" required>
+ 
+      <label for="foto">Foto da Receita</label>
+      <input type="file" id="foto" name="foto" accept="image/*">
+ 
+      <label for="modo">Modo de Preparo</label>
+      <textarea id="modo" name="modo" required></textarea>
+ 
+      <button type="submit" class="btn-primary">Enviar Receita</button>
+    </form>
+ 
+  </main>
+ 
+  <footer>
+    <p>Share and Cook 🤍</p>
+    <span>Compartilhe e cozinhe 🤍</span>
+  </footer>
+ 
+</body>
